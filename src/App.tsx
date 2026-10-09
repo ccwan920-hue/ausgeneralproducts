@@ -34,7 +34,7 @@ export function App() {
     <div className="site-shell">
       <header className="site-header">
         <a className="brand" href="#home" aria-label="Australia General Products home" onClick={closeMenu}>
-          <img src="/images/agp-logo.png" alt="Australia General Products" />
+          <img src="/images/agp-logo-silver.png" alt="Australia General Products" />
         </a>
         <button className="menu-button" type="button" aria-expanded={menuOpen} aria-label="Toggle navigation" onClick={() => setMenuOpen(!menuOpen)}>
           <span /><span />
@@ -154,7 +154,7 @@ export function App() {
       <footer className="footer">
         <div className="footer-art" />
         <div className="footer-grid">
-          <img src="/images/agp-logo.png" alt="Australia General Products" />
+          <img src="/images/agp-logo-silver.png" alt="Australia General Products" />
           <div><strong>Australia General Products Pty Ltd</strong><p>Straight from Australian.</p></div>
           <div className="footer-links"><button type="button" onClick={() => setLegalView("terms")}>Terms of use</button><button type="button" onClick={() => setLegalView("privacy")}>Privacy Policy</button></div>
         </div>
