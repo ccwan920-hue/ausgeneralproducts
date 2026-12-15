@@ -2,7 +2,8 @@ export type Language = "en" | "zh";
 
 export const copy = {
   en: {
-    docTitle: "Australia General Products | Australian Dairy & FMCG",
+    docTitle: "Australia General Products (AGP) | GIKBAN & Australian Tobacco",
+    metaDescription: "Australia General Products Pty Ltd (AGP), owner of GIKBAN — Australian tobacco, tobacco products, FMCG, and regulated product information for domestic and international markets.",
     nav: {
       home: "Home",
       about: "About Us",
@@ -116,7 +117,8 @@ export const copy = {
     },
   },
   zh: {
-    docTitle: "Australia General Products | 澳洲乳製品與快速消費品",
+    docTitle: "Australia General Products (AGP) | GIKBAN · Australian Tobacco 澳洲菸草與快速消費品",
+    metaDescription: "澳洲通用產品有限公司 (AGP) 為 GIKBAN（極點）品牌擁有人，專營 Australian tobacco、菸草製品 (tobacco) 與快速消費品 (FMCG)，服務澳洲國內與國際市場並提供合規產品資訊。",
     nav: {
       home: "首頁",
       about: "關於我們",

@@ -27,7 +27,11 @@ export function App() {
   useEffect(() => {
     document.documentElement.lang = lang === "zh" ? "zh-Hant" : "en";
     document.title = t.docTitle;
-  }, [lang, t.docTitle]);
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) {
+      metaDesc.setAttribute("content", t.metaDescription);
+    }
+  }, [lang, t.docTitle, t.metaDescription]);
 
   useEffect(() => {
     document.body.style.overflow = ageGateOpen || legalView ? "hidden" : "";
